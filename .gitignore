@@ -69,3 +69,7 @@ site/.astro/
 # report directories do not.
 site/test-results/
 site/playwright-report/
+
+# Agent instruction files stay on the maintainer's machine; they are never published.
+CLAUDE.md
+AGENTS.md
